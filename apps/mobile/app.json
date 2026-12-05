@@ -16,6 +16,7 @@
     },
     "plugins": [
       "expo-notifications"
-    ]
+    ],
+    "owner": "alisina137"
   }
 }
